@@ -1,1 +1,0 @@
-[[The approach|Home#https://github.com/user-attachments/assets/091257ec-2145-4344-bc6c-20826f655b6c]]
