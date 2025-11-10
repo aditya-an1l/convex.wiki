@@ -31,7 +31,7 @@
 **Target contributors**: API logic designer
 
 ### 1) Feature to allow user contribute in enriching json file
-MVP: Take input and update changes in dummy json, make sure pre existing data is not tampered
+**MVP**: Take input and update changes in dummy json, make sure pre existing data is not tampered
 Make an api using fastapi 
 1) Take input from the user
 2) Store the details of metadata like Language, Corresponding key word etc along with data(sort it out) till the admin reviews
@@ -42,11 +42,11 @@ Make an api using fastapi
 **Target contributors**: Web keyboard designer, Language keys expert , Key and Letters mapping logic designer
 
 ### 2) Make a custom keyboard which displays key according to the selected language
-MVP: First make it workable for Hindi language
+**MVP**: First make it workable for Hindi language
 1) Take input from the user
 2) Store the details of metadata like Language, Corresponding key word etc along with data(sort it out) till the admin reviews
 3) After admin accepts -
 4) Use meta data and update the right json language file
 
 
-- Feel free to approach at the time of queries.
+=> Feel free to approach at the time of queries.
