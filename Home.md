@@ -42,7 +42,7 @@ Make an api using fastapi
 **Target contributors**: Web keyboard designer, Language keys expert , Key and Letters mapping logic designer
 
 ### 2) Make a custom keyboard which displays key according to the selected language
-**MVP**: First make it workable for Hindi language
+**MVP**: Workable for Hindi language
 1) Take input from the user
 2) Store the details of metadata like Language, Corresponding key word etc along with data(sort it out) till the admin reviews
 3) After admin accepts -
