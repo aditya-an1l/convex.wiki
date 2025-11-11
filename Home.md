@@ -50,3 +50,10 @@ Make an api using fastapi
 
 
 => Feel free to approach at the time of queries.
+
+***
+## Current Progress
+<img width="431" height="663" alt="image" src="https://github.com/user-attachments/assets/6ba57751-0f98-4cd1-92fb-ad7665480949" />
+
+<img width="431" height="663" alt="image" src="https://github.com/user-attachments/assets/a3e2df7d-d02f-422e-abf1-8831cfba87d2" />
+
