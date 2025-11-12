@@ -49,6 +49,15 @@ Make an api using fastapi
 4) Use meta data and update the right json language file
 
 
+**Target contributors**: Backend logic developer
+
+### 3) Make a translator for java !!!
+**MVP**: Workable for hindi => java syntax with current hindi.json and transliteration module
+1) Take ms_trail.py and approach.py as inspiration
+2) Start making the code
+3) If you find any novel or deprecated approach while making the product, feel free to bring it to the maintainers notice!!!
+
+
 => Feel free to approach at the time of queries.
 
 ***
