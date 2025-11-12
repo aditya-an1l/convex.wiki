@@ -57,6 +57,12 @@ Make an api using fastapi
 2) Start making the code
 3) If you find any novel or deprecated approach while making the product, feel free to bring it to the maintainers notice!!!
 
+### 4) Find efficient way to store and parse over data of lang_packs in json
+**MVP**: Parse through multi possible values => return corresponding correct value
+1) Take an example of other language word (Hindi)
+2) Search through all possibilities (find which way of search is best)
+3) Return right paired value
+4) If not found return error
 
 => Feel free to approach at the time of queries.
 
