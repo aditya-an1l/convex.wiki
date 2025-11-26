@@ -2,8 +2,49 @@
 
 ## Workflow of the project
 
-<img width="800" height="600" alt="Pasted image 20251104194402 1" src="https://github.com/user-attachments/assets/091257ec-2145-4344-bc6c-20826f655b6c" />
+```mermaid
+flowchart TD
+    %% Entry Point
+    Start([Input Stream]) --> Tokens[Generate Tokens]
+    Tokens --> LangCheck{Check Language}
 
+    %% English / Standard Code Path
+    LangCheck -- English / Code --> CorpusCheck{Exists in<br/>Code Corpus?}
+    CorpusCheck -- Yes --> ValidToken[Valid Standard Token]
+    CorpusCheck -- No --> GuessLogic
+
+    %% Native Language Path
+    LangCheck -- Native Language --> MapCheck{Mapping Available?}
+    MapCheck -- Yes --> ConvexTrans[Convex Translation]
+    MapCheck -- No --> GuessLogic
+
+    %% Identification & Recovery Strategy
+    subgraph Recovery [Identification Strategy]
+        direction TB
+        GuessLogic[Run Fuzzy Match / Guess] --> IDCheck{Identification<br/>Successful?}
+        IDCheck -- Yes --> Correction[Apply Correction]
+        IDCheck -- No --> Error([Error: Unidentified])
+    end
+
+    %% Final Outputs
+    ValidToken --> Return([Return Token])
+    ConvexTrans --> Return
+    Correction --> Return
+
+    %% Styling Definitions
+    classDef process fill:#e3f2fd,stroke:#1565c0,stroke-width:2px,color:#0d47a1
+    classDef decision fill:#fff9c4,stroke:#fbc02d,stroke-width:2px,color:#f57f17
+    classDef success fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px,color:#1b5e20
+    classDef fail fill:#ffebee,stroke:#c62828,stroke-width:2px,color:#b71c1c
+    classDef terminal fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px,color:#4a148c
+
+    %% Apply Styles
+    class Tokens,ConvexTrans,GuessLogic,Correction process
+    class LangCheck,CorpusCheck,MapCheck,IDCheck decision
+    class ValidToken,Return success
+    class Error fail
+    class Start terminal
+```
 ***
 
 
